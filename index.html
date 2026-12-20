@@ -15,7 +15,6 @@ h1{font-size:clamp(26px,5vw,40px);margin:0 0 8px;line-height:1.4}
 p.lead{color:var(--mut);margin:0 0 36px;max-width:60ch}
 .grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
-.card video{width:100%;aspect-ratio:9/16;object-fit:cover;background:#000;display:block}
 .card div{padding:16px 18px 20px}
 .card h2{margin:0 0 4px;font-size:20px}
 .card p{margin:0 0 14px;color:var(--mut);font-size:14px}
@@ -27,11 +26,11 @@ footer{margin-top:36px;color:var(--mut);font-size:13px}
 <body>
 <main>
 <h1>سه سفارش‌گر سه‌بعدی</h1>
-<p class="lead">هر سه نمایشی‌اند و سفارش واقعی ثبت نمی‌شود. روی موبایل بهتر کار می‌کنند. ویدیوها کلیپ‌های معرفی هر سایت‌اند.</p>
+<p class="lead">هر سه نمایشی‌اند و سفارش واقعی ثبت نمی‌شود. روی موبایل بهتر کار می‌کنند. </p>
 <section class="grid">
-<article class="card"><video src="salad/reel.mp4" controls preload="none" playsinline></video><div><h2>سالادتو</h2><p>کاسهٔ خودت را بساز؛ هر ماده همان لحظه توی کاسه می‌افتد و ارزش غذایی زنده حساب می‌شود.</p><a href="salad/">باز کردن سایت</a></div></article>
-<article class="card"><video src="kebab/reel.mp4" controls preload="none" playsinline></video><div><h2>استودیو کباب</h2><p>کبابِ تو، مخصوصِ تو: گوشت، چربی، سیخ و منقل را در شش گام انتخاب کن.</p><a href="kebab/">باز کردن سایت</a></div></article>
-<article class="card"><video src="flower/reel.mp4" controls preload="none" playsinline></video><div><h2>گل‌آرا</h2><p>گل‌ها را انتخاب و ترکیب کن، کاغذ و روبان بزن و کارت تقدیم را بنویس.</p><a href="flower/">باز کردن سایت</a></div></article>
+<article class="card"><div><h2>سالادتو</h2><p>کاسهٔ خودت را بساز؛ هر ماده همان لحظه توی کاسه می‌افتد و ارزش غذایی زنده حساب می‌شود.</p><a href="salad/">باز کردن سایت</a></div></article>
+<article class="card"><div><h2>استودیو کباب</h2><p>کبابِ تو، مخصوصِ تو: گوشت، چربی، سیخ و منقل را در شش گام انتخاب کن.</p><a href="kebab/">باز کردن سایت</a></div></article>
+<article class="card"><div><h2>گل‌آرا</h2><p>گل‌ها را انتخاب و ترکیب کن، کاغذ و روبان بزن و کارت تقدیم را بنویس.</p><a href="flower/">باز کردن سایت</a></div></article>
 </section>
 <footer>ساخته‌شده با three.js و Vite. هر سایت یک فایل HTML مستقل است.</footer>
 </main>
